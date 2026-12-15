@@ -37,7 +37,7 @@
 
 <p>
   <a href="https://art.gscoelho.com">
-    <img align="left" width="132" src="./assets/projects/art.jpg" alt="European Art 3D View" />
+    <img align="left" width="160" height="90" src="./assets/projects/art.webp" alt="European Art 3D View" />
   </a>
   <strong><a href="https://art.gscoelho.com">European Art 3D View</a></strong> <code>Svelte</code> <code>Three.js</code><br/>
   An immersive 3D journey through European art history, exploring iconic works across different periods and movements.
@@ -46,7 +46,7 @@
 
 <p>
   <a href="https://music.gscoelho.com">
-    <img align="left" width="132" src="./assets/projects/react-music.webp" alt="React Music" />
+    <img align="left" width="160" height="90" src="./assets/projects/react-music.webp" alt="React Music" />
   </a>
   <strong><a href="https://music.gscoelho.com">React Music</a></strong> <code>React</code> <code>Deezer API</code><br/>
   A music streaming application powered by the Deezer API to browse, search, and listen to tracks.
@@ -55,7 +55,7 @@
 
 <p>
   <a href="https://radio.gscoelho.com">
-    <img align="left" width="132" src="./assets/projects/pomodoro-lofi.webp" alt="Pomodoro Lofi" />
+    <img align="left" width="160" height="90" src="./assets/projects/pomodoro-lofi.webp" alt="Pomodoro Lofi" />
   </a>
   <strong><a href="https://radio.gscoelho.com">Pomodoro Lofi</a></strong> <code>JavaScript</code> <code>HTML5</code> <code>CSS3</code><br/>
   A lo-fi radio streaming app combined with a Pomodoro timer to stay focused while listening to curated beats.
@@ -64,7 +64,7 @@
 
 <p>
   <a href="https://craft.gscoelho.com">
-    <img align="left" width="132" src="./assets/projects/svelte-craft.webp" alt="Svelte Craft" />
+    <img align="left" width="160" height="90" src="./assets/projects/svelte-craft.webp" alt="Svelte Craft" />
   </a>
   <strong><a href="https://craft.gscoelho.com">Svelte Craft</a></strong> <code>Svelte</code> <code>Threlte</code> <code>Three.js</code><br/>
   A Minecraft clone built in the browser featuring real-time 3D rendering with chunk-based world generation.
